@@ -25,11 +25,11 @@ function AboutSection() {
         <div className="flex justify-center order-1 lg:order-2">
           <Image
             src={personalData.profile}
-            width={380}
-            height={240}
+            width={200}
+            height={200}
             alt="Gautam Choudhary"
             className="rounded-lg transition-all duration-1000 grayscale hover:grayscale-0 hover:scale-110 cursor-pointer"
-            style={{ width: '240px', height: '300px' }}
+            style={{ width: 'auto', height: 'auto' }}
           />
         </div>
       </div>

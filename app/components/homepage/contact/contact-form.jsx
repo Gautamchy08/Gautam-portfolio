@@ -32,11 +32,12 @@ function ContactForm() {
     } else {
       setError({ ...error, required: false });
     };
+    console.log(userInput);
 
     try {
       setIsLoading(true);
       const res = await axios.post(
-        `${process.env.NEXT_PUBLIC_APP_URL}/api/contact`,
+        '/api/contact',
         userInput
       );
 
@@ -47,6 +48,7 @@ function ContactForm() {
         message: "",
       });
     } catch (error) {
+      console.log(error?.response?.data?.message);
       toast.error(error?.response?.data?.message);
     } finally {
       setIsLoading(false);
